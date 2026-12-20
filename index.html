@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leo's – Tuesday Pickup & Delivery</title>
+<meta name="description" content="Leo's Cleaners, Lisle IL – tell us what you need for Tuesday pickup and delivery.">
+<meta name="theme-color" content="#0e4a2c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Leo's">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--g:#0e4a2c;--gold:#d4a82a}
+*{box-sizing:border-box}
+body{margin:0;background:#e7edea;font:17px/1.5 Poppins,Arial,sans-serif;color:#1b1b1b}
+header{background:#fff}
+header img{display:block;width:100%;max-width:720px;margin:0 auto}
+main{max-width:720px;margin:0 auto;padding:0 0 24px}
+.help{margin:12px 16px;padding:14px 16px;background:#fff;border-radius:12px;border-left:6px solid var(--gold);font-size:16px}
+.help b{color:var(--g)}
+iframe{display:block;width:100%;height:1500px;border:0;background:#e7edea}
+.alt{text-align:center;margin:8px 16px 0;font-size:15px}
+.alt a{color:var(--g);font-weight:600}
+footer{text-align:center;font-size:14px;color:#444;padding:8px 16px 24px}
+</style>
+</head>
+<body>
+<header><img src="banner.png" alt="Leo's Cleaners – Tuesday Pickup & Delivery – (630) 969-3835, 4752 Main St, Lisle"></header>
+<main>
+  <p class="help" id="tip">📲 <b>Save this to your phone:</b> on iPhone tap Share ⬆️ then <b>Add to Home Screen</b>. On Android tap ⋮ then <b>Add to Home screen</b>.</p>
+  <iframe id="f" title="Leo's Tuesday form" src="https://docs.google.com/forms/d/e/1FAIpQLSdVUZW2yoC3OBZvSnRercGOGRvgXjbtxsIXuL_o5SOixK005Q/viewform?embedded=true">Loading…</iframe>
+  <p class="alt">Form not showing? <a href="https://docs.google.com/forms/d/e/1FAIpQLSdVUZW2yoC3OBZvSnRercGOGRvgXjbtxsIXuL_o5SOixK005Q/viewform">Open it here</a></p>
+</main>
+<footer>Leo's Cleaners · 4752 Main St, Lisle, IL 60532 · Call or text (630) 969-3835</footer>
+<script>
+{
+  const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+  if (standalone) document.getElementById('tip').remove();
+}
+</script>
+</body>
+</html>
